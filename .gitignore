@@ -1,0 +1,45 @@
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+*.egg
+dist-info/
+
+# ML / data
+*.h5
+*.pkl
+*.pth
+*.ckpt
+*.weights
+datasets/
+data/
+runs/
+checkpoints/
+logs/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
